@@ -2,7 +2,7 @@
   "gamerTag": "Dark Phoneix",
   "title": "Dark_PHoneix | Gaming Clips and Streams",
   "tagline": "Gaming clips and streams. New clips every week.",
-  "bio": "Welcome to Dark_PHoneix. Gaming clips, live streams, and community games. Follow for stream alerts, and catch the best moments on YouTube and Instagram at DarkPhoneixGG.",
+  "bio": "Dark_PHoneix gaming clips, highlights, and stream moments. New videos every week. Live on Twitch as DarkPhoneixGG and Kick as Dark_PHoneix, clips on Instagram @darkphoneixgg, community on Discord.",
   "device": "PC (Mouse & Keyboard \u2022 240Hz)",
   "epicTag": "DARKPHOENIX_LOG",
   "fortniteTag": "DARKPHOENIX_LOG",
@@ -12,12 +12,16 @@
   "discordMembers": "4,280 Squad Members",
   "showTwitch": true,
   "showYouTube": true,
-  "showKick": false,
+  "showKick": true,
   "primaryGames": [
-    "Fortnite Ranked",
-    "Call of Duty: Warzone",
+    "Fortnite",
+    "Warzone",
+    "Borderlands",
     "Off The Grid",
-    "The Finals"
+    "Resident Evil",
+    "Dying Light",
+    "Dead Island",
+    "Apex Legends"
   ],
   "gamesData": [
     {
@@ -141,18 +145,18 @@
       "activity": "Viewer 1v1 Customs & Community Wagers"
     }
   ],
-  "scheduleNote": "Stream schedule to be confirmed with Ryan. Announcements will be posted in Discord #stream-schedule after Nate approves them.",
+  "scheduleNote": "No set live times. Ryan goes live on a whim; announcements post in Discord #live-now after Nate approves them. First stream game: Fortnite.",
   "socials": {
     "twitch": "https://www.twitch.tv/darkphoneixgg",
     "youtube": "https://www.youtube.com/@DarkPhoneixGG",
     "instagram": "https://www.instagram.com/darkphoneixgg/",
     "discord": "",
-    "facebook": "",
-    "kick": "",
+    "facebook": "https://www.facebook.com/profile.php?id=61598252160221",
+    "kick": "https://kick.com/dark-phoneix",
     "fortniteGg": "https://fortnite.gg/sprites?id=3847681"
   },
   "twitchChannel": "darkphoneixgg",
-  "kickChannel": "",
+  "kickChannel": "dark-phoneix",
   "theme": {
     "accentColor": "#E63926",
     "redColor": "#FF453A",
@@ -163,8 +167,8 @@
     "displayName": "Dark_PHoneix",
     "handle": "DarkPhoneixGG",
     "logoStatus": "Approved Spider-Verse PNG is a pending repo asset; snapshot push is UTF-8 only.",
-    "facebookStatus": "Page pending Dec 29, 2026 retry.",
-    "kickStatus": "Exact handle Dark_PHoneix from Ryan screenshot; public URL and editor access unverified.",
+    "facebookStatus": "Dark Phoneix Gaming Page live Dec 29, 2026; Ryan has no Facebook, Page is Nate-managed.",
+    "kickStatus": "Verified Dec 30, 2026: https://kick.com/dark-phoneix, 10 followers. Editor/mod access unverified.",
     "discordStatus": "Private invite-only server; no public invite link yet."
   }
 }
