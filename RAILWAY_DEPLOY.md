@@ -1,15 +1,18 @@
 # Railway Deployment — Ryan's Clips Site
 
 Single-service deploy: one Node process serves the frontend, the API, and the
-Twitch/YouTube webhooks. No database, no separate frontend service, no build
-step. Stays on Railway's free tier comfortably.
+Twitch/YouTube webhooks. No separate frontend service is required. Build the
+Vite frontend with Node.js 24.24.0 and the committed npm lockfile. Railway resource
+charges depend on the account plan and usage.
 
 ## 1. Create the project
 
 1. Push this folder to a GitHub repo.
 2. In [Railway](https://railway.app) → New Project → Deploy from Repo → pick the repo.
-3. Railway auto-detects Node (Nixpacks) via `railway.json`. Start command is
-   `node server.js`, health check is `GET /health`.
+3. Use Railpack; Node.js `24.24.0` is pinned in `package.json`. Set
+   `RAILPACK_NODE_VERSION=24.24.0` and `RAILPACK_INSTALL_CMD=npm ci` in the
+   service. Build command is `npm run build`, start command is `node server.js`,
+   and the health check is `GET /health`. Verify the build log reports Node 24.24.0.
 
 ## 2. Add a volume (so clips + page edits survive redeploys)
 
