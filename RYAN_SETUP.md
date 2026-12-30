@@ -1,4 +1,22 @@
-# Ryan's Setup Guide — Make the Site Yours
+# Ryan Setup and Recording Checklist
+
+Nate is your manager for Dark_PHoneix. You stream and record; Nate and Muse review the footage, clip the best moments, and draft posts for Nate's exact approval.
+
+Before the first stream, confirm with Nate:
+
+- [ ] Main games
+- [ ] Stream days, start times, and timezone
+- [ ] Recording software, resolution, frame rate, and audio setup
+- [ ] Where recordings land and how Nate/Muse access them
+- [ ] Twitch DarkPhoneixGG sign-in, stream title, category, recording and VOD settings
+- [ ] Kick exact channel URL and editor access
+- [ ] First stream date
+
+Full workflow: [Creator manager operating system](docs/CREATOR_MANAGER.md). First posts: [drafts only](docs/FIRST_POSTS.md), pending Nate's exact approval.
+
+Secrets stay in secure entry, delegated access, or Railway Variables. Never put passwords or tokens in this repo.
+
+---
 
 > You don't need this file — the same walkthrough is built into
 > **`https://<your-site>/admin`** (section 03) after you log in. This is just a backup copy.

@@ -1,4 +1,21 @@
-# Ryan's Clips Site & Live Stream Portal
+# Dark_PHoneix Clips Site and Creator Manager Hub
+
+Dark_PHoneix is Ryan's gaming brand, managed by Nate. Ryan streams and records; Nate and Muse review recordings and VODs, score clip moments, prepare edits and captions, and draft posts for Nate's exact approval. Nothing auto-posts.
+
+**Start here:** [Creator manager operating system](docs/CREATOR_MANAGER.md) for roles, pipeline, rubric, cadence, daily and weekly duties, and approval gates. [First post drafts](docs/FIRST_POSTS.md) are drafts only pending Nate's exact approval.
+
+## Verified accounts, Dec 28, 2026
+
+- Twitch DarkPhoneixGG: https://www.twitch.tv/darkphoneixgg, logo and bio saved.
+- Instagram @darkphoneixgg: https://www.instagram.com/darkphoneixgg/, logo and bio pending email-code sign-in.
+- YouTube Dark_PHoneix @DarkPhoneixGG: https://www.youtube.com/@DarkPhoneixGG, logo and description saved.
+- Discord Dark_PHoneix: private invite-only server, logo and channels saved, no public invite yet.
+- Facebook Dark_PHoneix Page: pending Dec 29, 2026 retry after the daily Page limit.
+- Kick Dark_PHoneix: exact handle from Ryan's screenshot, public URL and editor access unverified. Do not publish a guessed link.
+
+Approved Spider-Verse logo PNG is a pending repo asset because the snapshot push route is UTF-8 only. Existing logo files are unchanged.
+
+---
 
 Personal gaming clip vault and live stream indicator for Ryan. Built with Node.js, Express, and vanilla frontend. Designed to deploy on Railway with $0/mo ongoing cost.
 

@@ -1,19 +1,28 @@
 {
-  "gamerTag": "Dark Phoenix",
-  "title": "Dark Phoenix | Clips Vault & Kick Stream",
-  "tagline": "Tactical Ranked Specialist • Battle Royale & Arena Content Creator.",
-  "bio": "Tactical Ranked Specialist • Battle Royale & Arena Content Creator. Ranked grinds, tournament wipes, and squad chaos — live on Kick.",
-  "device": "PC (Mouse & Keyboard • 240Hz)",
+  "gamerTag": "Dark Phoneix",
+  "title": "Dark_PHoneix | Gaming Clips and Streams",
+  "tagline": "Gaming clips and streams. New clips every week.",
+  "bio": "Dark_PHoneix gaming clips, highlights, and stream moments. New videos every week. Live on Twitch as DarkPhoneixGG and Kick as Dark_PHoneix, clips on Instagram @darkphoneixgg, community on Discord.",
+  "device": "PC (Mouse & Keyboard \u2022 240Hz)",
   "epicTag": "DARKPHOENIX_LOG",
   "fortniteTag": "DARKPHOENIX_LOG",
   "fortniteGgUrl": "https://fortnite.gg/sprites?id=3847681",
   "discordTag": "darkphoenix",
   "rankedPr": "#1,420",
   "discordMembers": "4,280 Squad Members",
-  "showTwitch": false,
-  "showYouTube": false,
+  "showTwitch": true,
+  "showYouTube": true,
   "showKick": true,
-  "primaryGames": ["Fortnite Ranked", "Call of Duty: Warzone", "Off The Grid", "The Finals"],
+  "primaryGames": [
+    "Fortnite",
+    "Warzone",
+    "Borderlands",
+    "Off The Grid",
+    "Resident Evil",
+    "Dying Light",
+    "Dead Island",
+    "Apex Legends"
+  ],
   "gamesData": [
     {
       "id": "Fortnite Ranked",
@@ -28,7 +37,7 @@
       "winRate": "28%",
       "matches": "1,240+",
       "hours": "620h",
-      "primaryMeta": "Gatekeeper Shotgun • Combat AR",
+      "primaryMeta": "Gatekeeper Shotgun \u2022 Combat AR",
       "dropLocation": "The Underworld"
     },
     {
@@ -44,7 +53,7 @@
       "winRate": "24%",
       "matches": "780+",
       "hours": "340h",
-      "primaryMeta": "Striker 9 SMG • KATT-AMR Sniper",
+      "primaryMeta": "Striker 9 SMG \u2022 KATT-AMR Sniper",
       "dropLocation": "Rebirth Island Prison"
     },
     {
@@ -60,7 +69,7 @@
       "winRate": "31%",
       "matches": "340+",
       "hours": "190h",
-      "primaryMeta": "Ripper Carbine • Kinetic Blade",
+      "primaryMeta": "Ripper Carbine \u2022 Kinetic Blade",
       "dropLocation": "Teardrop Island Core"
     },
     {
@@ -76,7 +85,7 @@
       "winRate": "35%",
       "matches": "210+",
       "hours": "120h",
-      "primaryMeta": "Lewis Gun • Mesh Shield • RPG",
+      "primaryMeta": "Lewis Gun \u2022 Mesh Shield \u2022 RPG",
       "dropLocation": "Monaco Stadium"
     }
   ],
@@ -85,9 +94,9 @@
       "game": "Call of Duty: Warzone",
       "tier": "S-TIER META",
       "primary": "Striker 9 SMG",
-      "primarySpecs": "Sonic Suppressor • Striker Recon Barrel • 50 Rnd Drum • Sakin ZX Grip",
+      "primarySpecs": "Sonic Suppressor \u2022 Striker Recon Barrel \u2022 50 Rnd Drum \u2022 Sakin ZX Grip",
       "secondary": "MCW Assault Rifle",
-      "secondarySpecs": "High Grain Ammo • Cyclone Long Barrel • L4R Flash Hider",
+      "secondarySpecs": "High Grain Ammo \u2022 Cyclone Long Barrel \u2022 L4R Flash Hider",
       "utility": "Smoke Grenade & Semtex",
       "color": "#ff453a"
     },
@@ -95,9 +104,9 @@
       "game": "Fortnite Ranked",
       "tier": "TOURNAMENT META",
       "primary": "Gatekeeper Shotgun",
-      "primarySpecs": "Drum Mag • Speed Foregrip • Muzzle Brake",
+      "primarySpecs": "Drum Mag \u2022 Speed Foregrip \u2022 Muzzle Brake",
       "secondary": "Combat Assault Rifle",
-      "secondarySpecs": "Extended Mag • Red Dot Optic • Angled Foregrip",
+      "secondarySpecs": "Extended Mag \u2022 Red Dot Optic \u2022 Angled Foregrip",
       "utility": "Shockwave Grenades & Flowberry Fizz",
       "color": "#00d4ff"
     },
@@ -105,9 +114,9 @@
       "game": "Off The Grid",
       "tier": "CYBER-PRO BUILD",
       "primary": "Ripper Carbine",
-      "primarySpecs": "Compensator 3.0 • Extended Mag • Holo Sight",
+      "primarySpecs": "Compensator 3.0 \u2022 Extended Mag \u2022 Holo Sight",
       "secondary": "Heavy Katana Cyberlimb",
-      "secondarySpecs": "High Kinetic Burst • Dash Cooldown Mod",
+      "secondarySpecs": "High Kinetic Burst \u2022 Dash Cooldown Mod",
       "utility": "Deployable Shield & Adrenaline Stims",
       "color": "#53fc18"
     }
@@ -120,22 +129,85 @@
     "audio": "STUDIO IEMs + FOOTSTEP EQ"
   },
   "schedule": [
-    { "days": "MONDAY", "time": "6:00 PM EST", "activity": "Fortnite Ranked Arena Grinds" },
-    { "days": "TUE & WED", "time": "7:00 PM EST", "activity": "Warzone Sweats & Resurgence" },
-    { "days": "WEEKENDS", "time": "12:00 PM EST", "activity": "Viewer 1v1 Customs & Community Wagers" }
+    {
+      "days": "MONDAY",
+      "time": "6:00 PM EST",
+      "activity": "Fortnite Ranked Arena Grinds"
+    },
+    {
+      "days": "TUE & WED",
+      "time": "7:00 PM EST",
+      "activity": "Warzone Sweats & Resurgence"
+    },
+    {
+      "days": "WEEKENDS",
+      "time": "12:00 PM EST",
+      "activity": "Viewer 1v1 Customs & Community Wagers"
+    }
   ],
-  "scheduleNote": "Live broadcast radar synced. Stream alerts & community drops are announced in Discord #live-stream-pings.",
+  "scheduleNote": "No set live times. Ryan goes live on a whim; announcements post in Discord #live-now after Nate approves them. First stream game: Fortnite.",
   "socials": {
+    "twitch": "https://www.twitch.tv/darkphoneixgg",
+    "youtube": "https://www.youtube.com/@DarkPhoneixGG",
+    "instagram": "https://www.instagram.com/darkphoneixgg/",
+    "discord": "",
+    "facebook": "https://www.facebook.com/profile.php?id=61598252160221",
     "kick": "https://kick.com/dark-phoneix",
-    "discord": "https://discord.com/users/darkphoenix",
     "fortniteGg": "https://fortnite.gg/sprites?id=3847681"
   },
-  "twitchChannel": "",
+  "twitchChannel": "darkphoneixgg",
   "kickChannel": "dark-phoneix",
   "theme": {
     "accentColor": "#E63926",
     "redColor": "#FF453A",
     "goldColor": "#FF9500",
     "bgDark": "#0A0B0E"
-  }
+  },
+  "brand": {
+    "displayName": "Dark_PHoneix",
+    "handle": "DarkPhoneixGG",
+    "logoStatus": "Approved Spider-Verse PNG is a pending repo asset; snapshot push is UTF-8 only.",
+    "facebookStatus": "Dark Phoneix Gaming Page live Dec 29, 2026; Ryan has no Facebook, Page is Nate-managed.",
+    "kickStatus": "Verified Dec 30, 2026: https://kick.com/dark-phoneix, 10 followers. Editor/mod access unverified.",
+    "discordStatus": "Private invite-only server; no public invite link yet."
+  },
+  "featuredClips": [
+    {
+      "title": "all heas",
+      "platform": "Kick",
+      "game": "The Finals",
+      "views": 41,
+      "duration": "00:30",
+      "url": "https://kick.com/dark-phoneix/clips/clip_01JXPHRS5KQAQVYZ0P5N6Z5MCK",
+      "status": "candidate, review and Ryan rights confirmation before promo repost"
+    },
+    {
+      "title": "Youuu",
+      "platform": "Kick",
+      "game": "The Finals",
+      "views": 24,
+      "duration": "00:17",
+      "url": "https://kick.com/dark-phoneix/clips/clip_01JY0CW5JAFA0TYYZV0F3SDX3Q",
+      "status": "candidate"
+    },
+    {
+      "title": "Yooo",
+      "platform": "Kick",
+      "game": "Call of Duty: Black Ops 6",
+      "views": 23,
+      "duration": "00:30",
+      "url": "https://kick.com/dark-phoneix/clips/clip_01JYARFPJJQW8ARY5A0PM7KYAT",
+      "status": "candidate"
+    },
+    {
+      "title": "Off the grid",
+      "platform": "Kick",
+      "game": "Off The Grid",
+      "views": 11,
+      "duration": "00:30",
+      "url": "https://kick.com/dark-phoneix/clips/clip_01K1EGA0G355C9A0NRMQF4TK3H",
+      "status": "candidate"
+    }
+  ],
+  "weeklyClipRoutine": "One master clip per week minimum from Twitch/Kick VOD, Streamlabs recording, or Kick back catalog. Score, edit 9:16, Nate exact approval, publish batch to YouTube Shorts, Instagram Reels, Facebook, Discord #clips, feature on website."
 }
