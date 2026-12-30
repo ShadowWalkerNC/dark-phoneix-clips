@@ -4,6 +4,9 @@
   "description": "Dark Phoneix gaming clips portal and live status dashboard",
   "main": "server.js",
   "type": "commonjs",
+  "engines": {
+    "node": "24.24.0"
+  },
   "scripts": {
     "start": "node server.js",
     "dev": "node --watch server.js",
