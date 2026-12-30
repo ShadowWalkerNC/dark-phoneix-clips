@@ -170,5 +170,44 @@
     "facebookStatus": "Dark Phoneix Gaming Page live Dec 29, 2026; Ryan has no Facebook, Page is Nate-managed.",
     "kickStatus": "Verified Dec 30, 2026: https://kick.com/dark-phoneix, 10 followers. Editor/mod access unverified.",
     "discordStatus": "Private invite-only server; no public invite link yet."
-  }
+  },
+  "featuredClips": [
+    {
+      "title": "all heas",
+      "platform": "Kick",
+      "game": "The Finals",
+      "views": 41,
+      "duration": "00:30",
+      "url": "https://kick.com/dark-phoneix/clips/clip_01JXPHRS5KQAQVYZ0P5N6Z5MCK",
+      "status": "candidate, review and Ryan rights confirmation before promo repost"
+    },
+    {
+      "title": "Youuu",
+      "platform": "Kick",
+      "game": "The Finals",
+      "views": 24,
+      "duration": "00:17",
+      "url": "https://kick.com/dark-phoneix/clips/clip_01JY0CW5JAFA0TYYZV0F3SDX3Q",
+      "status": "candidate"
+    },
+    {
+      "title": "Yooo",
+      "platform": "Kick",
+      "game": "Call of Duty: Black Ops 6",
+      "views": 23,
+      "duration": "00:30",
+      "url": "https://kick.com/dark-phoneix/clips/clip_01JYARFPJJQW8ARY5A0PM7KYAT",
+      "status": "candidate"
+    },
+    {
+      "title": "Off the grid",
+      "platform": "Kick",
+      "game": "Off The Grid",
+      "views": 11,
+      "duration": "00:30",
+      "url": "https://kick.com/dark-phoneix/clips/clip_01K1EGA0G355C9A0NRMQF4TK3H",
+      "status": "candidate"
+    }
+  ],
+  "weeklyClipRoutine": "One master clip per week minimum from Twitch/Kick VOD, Streamlabs recording, or Kick back catalog. Score, edit 9:16, Nate exact approval, publish batch to YouTube Shorts, Instagram Reels, Facebook, Discord #clips, feature on website."
 }
